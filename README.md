@@ -1,7 +1,5 @@
-# koekoek-portaal
+# koekoek-portaal (verhuisd)
 
-Klantportalen van Koekoek Creative, gepubliceerd via GitHub Pages.
-
-Elke map is het portaal van één klant: één HTML-bestand waarin de inhoud versleuteld staat.
-Zonder de link met de toegangscode is een portaal niet te lezen. De pagina's worden gebouwd
-vanuit de PPC OS-hub (`shared/klantportaal/build.mjs`), bewerk ze hier niet met de hand.
+De klantportalen van Koekoek Creative staan sinds 1 december 2026 in
+`jaspercreative1107/koekoek-portaal`. Deze repo stuurt oude links door naar het nieuwe adres,
+met de toegangscode erbij. Bewerk hier niets meer.
